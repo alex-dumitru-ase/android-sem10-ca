@@ -1,0 +1,30 @@
+<movies>
+    <Movie>
+        <movieTitle>Inception</movieTitle>
+        <profit>836800000</profit>
+        <movieGenre>Sci-Fi</movieGenre>
+        <releaseDate>2010-07-16</releaseDate>
+        <platform>Netflix</platform>
+    </Movie>
+    <Movie>
+        <movieTitle>The Dark Knight</movieTitle>
+        <profit>1005000000</profit>
+        <movieGenre>Action</movieGenre>
+        <releaseDate>2008-07-18</releaseDate>
+        <platform>HBO Max</platform>
+    </Movie>
+    <Movie>
+        <movieTitle>Interstellar</movieTitle>
+        <profit>701700000</profit>
+        <movieGenre>Sci-Fi</movieGenre>
+        <releaseDate>2014-11-07</releaseDate>
+        <platform>Amazon Prime</platform>
+    </Movie>
+    <Movie>
+        <movieTitle>Tenet</movieTitle>
+        <profit>365300000</profit>
+        <movieGenre>Action</movieGenre>
+        <releaseDate>2020-08-26</releaseDate>
+        <platform>Netflix</platform>
+    </Movie>
+</movies>
